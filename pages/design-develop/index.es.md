@@ -36,7 +36,7 @@ footer: >
 {% include box.html type="start" title="Resumen" class="" %}
 {:/}
 
-Orientación para escribir, diseñar y desarrollar sobre la accesibilidad.
+Orientación para test escribir, diseñar y desarrollar sobre la accesibilidad.
 
 {::nomarkdown}
 {% include box.html type="end" %}
